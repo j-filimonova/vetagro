@@ -1,0 +1,11 @@
+{
+  "name": "vetagro",
+  "private": true,
+  "description": "Веб-маркетплейс ветеринарных услуг и препаратов для сельскохозяйственных животных",
+  "scripts": {
+    "install:all": "npm --prefix server install && npm --prefix client install",
+    "dev:server": "npm --prefix server run dev",
+    "dev:client": "npm --prefix client run dev",
+    "test": "npm --prefix server test && npm --prefix client test"
+  }
+}
